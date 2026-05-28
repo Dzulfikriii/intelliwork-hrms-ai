@@ -260,98 +260,96 @@ Three services in a monorepo:
 
 ## 5. Screenshots
 
-> Drop screenshots into `./screenshots/` as `1.jpeg`, `2.jpeg`, … — the references below resolve automatically.
-
 ### Auth & Onboarding (tenant signup)
-![Login](./screenshots/1.jpeg)
-![Register / company workspace creation](./screenshots/2.jpeg)
+![Login](./screenshots/1.png)
+![Register / company workspace creation](./screenshots/2.png)
 
 ### Role-based Dashboards
-![Employee dashboard](./screenshots/4.jpeg)
-![HR / manager dashboard](./screenshots/3.jpeg)
+![Employee dashboard](./screenshots/4.png)
+![HR / manager dashboard](./screenshots/3.png)
 
 ### AI Assistant (chat)
 RAG with citations + confidence, agentic actions via function-calling.
 
-![AI chat — RAG answer with citations](./screenshots/6.jpeg)
-![AI chat — agent action (leave balance / payslip / ticket)](./screenshots/7.jpeg)
+![AI chat — RAG answer with citations](./screenshots/6.png)
+![AI chat — agent action (leave balance / payslip / ticket)](./screenshots/7.png)
 
 ### Knowledge Base
 Upload → chunk → embed (OpenAI) → pgvector search · health dashboard.
 
-![Knowledge base — documents](./screenshots/8.jpeg)
-![Knowledge base — health / embedding status](./screenshots/9.jpeg)
+![Knowledge base — documents](./screenshots/8.png)
+![Knowledge base — health / embedding status](./screenshots/9.png)
 
 ### Employees & Org
 Encrypted PII, directory, org chart, CSV bulk import.
 
-![Employees directory](./screenshots/10.jpeg)
-![Employee detail (doc vault)](./screenshots/11.jpeg)
-![Org chart](./screenshots/12.jpeg)
+![Employees directory](./screenshots/10.png)
+![Employee detail (doc vault)](./screenshots/11.png)
+![Org chart](./screenshots/12.png)
 
 ### Leave & Attendance
 Configurable rules engine (tenure tiers, notice, docs, gender, balances), multi-level approval, calendar; clock in/out, lateness, OT, corrections.
 
-![Leave — request + balance](./screenshots/13.jpeg)
-![Leave — approval queue](./screenshots/0.jpeg)
-![Attendance — clock in/out](./screenshots/14.jpeg)
-![Attendance — overtime / corrections](./screenshots/15.jpeg)
+![Leave — request + balance](./screenshots/13.png)
+![Leave — approval queue](./screenshots/0.png)
+![Attendance — clock in/out](./screenshots/14.png)
+![Attendance — overtime / corrections](./screenshots/15.png)
 
 ### Payroll (MY statutory)
 EPF / SOCSO / EIS / PCB, runs, payslips, bank-file CSV, finance approval.
 
-![Payroll — run](./screenshots/0.jpeg)
-![Payslip detail](./screenshots/0.jpeg)
-![Bank file / finance approval](./screenshots/0.jpeg)
+![Payroll — run](./screenshots/0.png)
+![Payslip detail](./screenshots/0.png)
+![Bank file / finance approval](./screenshots/0.png)
 
 ### Claims & Tickets
 Submit → manager → finance approval; ticket SLA, internal notes, CSAT, AI-transcript escalation.
 
-![Claims](./screenshots/16.jpeg)
-![Support tickets](./screenshots/0.jpeg)
+![Claims](./screenshots/16.png)
+![Support tickets](./screenshots/0.png)
 
 ### Performance & Growth
 Review cycles, OKR/KPI goals, 360 routing, PIP, promotions, calibration.
 
-![Performance — goals](./screenshots/0.jpeg)
-![Performance — reviews / 360](./screenshots/0.jpeg)
+![Performance — goals](./screenshots/0.png)
+![Performance — reviews / 360](./screenshots/0.png)
 
 ### Recruitment
 Job requisitions, candidate Kanban pipeline, interviews + scorecards, **AI natural-language candidate search**.
 
-![Recruitment — pipeline (Kanban)](./screenshots/0.jpeg)
-![Recruitment — AI candidate search](./screenshots/0.jpeg)
+![Recruitment — pipeline (Kanban)](./screenshots/0.png)
+![Recruitment — AI candidate search](./screenshots/0.png)
 
 ### Onboarding & Learning
 Checklist templates + per-employee instances; LMS courses, lessons, enrollment, quiz engine, certificates.
 
-![Onboarding checklist](./screenshots/0.jpeg)
-![Learning — course detail](./screenshots/0.jpeg)
+![Onboarding checklist](./screenshots/0.png)
+![Learning — course detail](./screenshots/0.png)
 
 ### Assets, Engagement & Surveys
 Asset registry & assignment, kudos leaderboard, polls / pulse surveys, eNPS.
 
-![Assets](./screenshots/0.jpeg)
-![Engagement — kudos](./screenshots/0.jpeg)
+![Assets](./screenshots/0.png)
+![Engagement — kudos](./screenshots/0.png)
 
 ### Reports & Analytics
 Headcount, leave, payroll, claims, recruitment, attendance; custom report builder; predictive attrition risk.
 
-![Reports — overview](./screenshots/0.jpeg)
-![Custom report builder](./screenshots/0.jpeg)
+![Reports — overview](./screenshots/0.png)
+![Custom report builder](./screenshots/0.png)
 
 ### Settings, Integrations & Notifications
 Company profile, leave/claim types, departments, custom fields, custom roles, webhooks (in/out, signing secret, delivery log), notification bell.
 
-![Settings — company](./screenshots/0.jpeg)
-![Integrations / webhooks](./screenshots/0.jpeg)
-![Notification bell + preferences](./screenshots/0.jpeg)
+![Settings — company](./screenshots/0.png)
+![Integrations / webhooks](./screenshots/0.png)
+![Notification bell + preferences](./screenshots/0.png)
 
 ### Platform Super-Admin
 Tenants, MRR/ARR/conversion, health, feature flags, trial extend/suspend.
 
-![Platform admin — tenants](./screenshots/0.jpeg)
-![Platform admin — revenue / health](./screenshots/0.jpeg)
+![Platform admin — tenants](./screenshots/0.png)
+![Platform admin — revenue / health](./screenshots/0.png)
 
 ---
 
