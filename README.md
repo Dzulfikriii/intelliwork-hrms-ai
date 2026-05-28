@@ -341,9 +341,9 @@ Headcount, leave, payroll, claims, recruitment, attendance; custom report builde
 ### Settings, Integrations & Notifications
 Company profile, leave/claim types, departments, custom fields, custom roles, webhooks (in/out, signing secret, delivery log), notification bell.
 
-![Settings — company](./screenshots/0.png)
-![Integrations / webhooks](./screenshots/0.png)
-![Notification bell + preferences](./screenshots/0.png)
+![Settings — company](./screenshots/20.png)
+![Integrations / webhooks](./screenshots/21.png)
+![Notification bell + preferences](./screenshots/23.png)
 
 ### Platform Super-Admin
 Tenants, MRR/ARR/conversion, health, feature flags, trial extend/suspend.
