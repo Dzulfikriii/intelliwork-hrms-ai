@@ -348,8 +348,8 @@ Company profile, leave/claim types, departments, custom fields, custom roles, we
 ### Platform Super-Admin
 Tenants, MRR/ARR/conversion, health, feature flags, trial extend/suspend.
 
-![Platform admin — tenants](./screenshots/0.png)
-![Platform admin — revenue / health](./screenshots/0.png)
+![Platform admin — tenants](./screenshots/18.png)
+![Platform admin — revenue / health](./screenshots/19.png)
 
 ---
 
