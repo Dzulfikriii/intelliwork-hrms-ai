@@ -291,52 +291,45 @@ Encrypted PII, directory, org chart, CSV bulk import.
 Configurable rules engine (tenure tiers, notice, docs, gender, balances), multi-level approval, calendar; clock in/out, lateness, OT, corrections.
 
 ![Leave — request + balance](./screenshots/13.png)
-![Leave — approval queue](./screenshots/0.png)
 ![Attendance — clock in/out](./screenshots/14.png)
 ![Attendance — overtime / corrections](./screenshots/15.png)
 
-### Payroll (MY statutory)
-EPF / SOCSO / EIS / PCB, runs, payslips, bank-file CSV, finance approval.
-
-![Payroll — run](./screenshots/0.png)
-![Payslip detail](./screenshots/0.png)
-![Bank file / finance approval](./screenshots/0.png)
 
 ### Claims & Tickets
 Submit → manager → finance approval; ticket SLA, internal notes, CSAT, AI-transcript escalation.
 
 ![Claims](./screenshots/16.png)
-![Support tickets](./screenshots/0.png)
+![Support tickets](./screenshots/34.png)
 
 ### Performance & Growth
 Review cycles, OKR/KPI goals, 360 routing, PIP, promotions, calibration.
 
-![Performance — goals](./screenshots/0.png)
-![Performance — reviews / 360](./screenshots/0.png)
+![Performance — goals](./screenshots/32.png)
+![Performance — reviews / 360](./screenshots/33.png)
 
 ### Recruitment
 Job requisitions, candidate Kanban pipeline, interviews + scorecards, **AI natural-language candidate search**.
 
-![Recruitment — pipeline (Kanban)](./screenshots/0.png)
-![Recruitment — AI candidate search](./screenshots/0.png)
+![Recruitment — pipeline (Kanban)](./screenshots/30.png)
+![Recruitment — AI candidate search](./screenshots/31.png)
 
 ### Onboarding & Learning
 Checklist templates + per-employee instances; LMS courses, lessons, enrollment, quiz engine, certificates.
 
-![Onboarding checklist](./screenshots/0.png)
-![Learning — course detail](./screenshots/0.png)
+![Onboarding checklist](./screenshots/28.png)
+![Learning — course detail](./screenshots/29.png)
 
 ### Assets, Engagement & Surveys
 Asset registry & assignment, kudos leaderboard, polls / pulse surveys, eNPS.
 
-![Assets](./screenshots/0.png)
-![Engagement — kudos](./screenshots/0.png)
+![Assets](./screenshots/26.png)
+![Engagement — kudos](./screenshots/27.png)
 
 ### Reports & Analytics
 Headcount, leave, payroll, claims, recruitment, attendance; custom report builder; predictive attrition risk.
 
-![Reports — overview](./screenshots/0.png)
-![Custom report builder](./screenshots/0.png)
+![Reports — overview](./screenshots/24.png)
+![Custom report builder](./screenshots/25.png)
 
 ### Settings, Integrations & Notifications
 Company profile, leave/claim types, departments, custom fields, custom roles, webhooks (in/out, signing secret, delivery log), notification bell.
